@@ -15,6 +15,13 @@
 - 🚀 **Fast & Lightweight** - Pure Node.js, no dependencies needed
 - 💡 **Beginner Friendly** - Clear descriptions and copy-paste ready examples
 
+## 📸 Screenshots
+
+![Help](https://raw.githubusercontent.com/mchinnappan100/npmjs-images/main/pgdoc/pgdoc-2.png)
+![Interal](https://raw.githubusercontent.com/mchinnappan100/npmjs-images/main/pgdoc/pgdoc-3.png)
+![Advanced](https://raw.githubusercontent.com/mchinnappan100/npmjs-images/main/pgdoc/pgdoc-1.png)
+
+
 ## 📦 Installation
 
 ### Global Installation (Recommended)
@@ -43,7 +50,7 @@ pgdoc --help
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/pgdoc-cli.git
+git clone https://github.com/mchinnappan100/pgdoc-cli.git
 cd pgdoc-cli
 
 # Make executable
@@ -250,7 +257,6 @@ pgdoc-cli/
 ├── pgdoc.js           # Main CLI script
 ├── package.json       # Package configuration
 ├── README.md          # This file
-└── examples/          # Example outputs (optional)
 ```
 
 ### Adding New Commands
@@ -334,7 +340,7 @@ If you find this tool helpful, please consider giving it a star on GitHub!
 
 **Made with 🐘 and ☕ by PostgreSQL enthusiasts**
 
-## 📸 Screenshots
+
 
 ### Command Line Options
 ![psql-help screenshot](https://via.placeholder.com/800x400/1f2937/3b82f6?text=psql-help+Documentation)

@@ -1,6 +1,6 @@
 {
   "name": "pgdoc-cli",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Beautiful HTML documentation generator for PostgreSQL commands",
   "main": "pgdoc.js",
   "publisher": "mohanchinnappan",

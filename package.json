@@ -1,0 +1,37 @@
+{
+  "name": "pgdoc-cli",
+  "version": "1.0.0",
+  "description": "Beautiful HTML documentation generator for PostgreSQL commands",
+  "main": "pgdoc.js",
+  "publisher": "mohanchinnappan",
+  "bin": {
+    "pgdoc": "./pgdoc.js"
+  },
+  "scripts": {
+    "start": "node pgdoc.js",
+    "test": "node pgdoc.js psql-help -o test-output.html"
+  },
+  "keywords": [
+    "postgresql",
+    "psql",
+    "documentation",
+    "cli",
+    "database",
+    "postgres",
+    "reference",
+    "cheatsheet"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mchinnappan100/pgdoc-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mchinnappan100/pgdoc-cli/issues"
+  },
+  "homepage": "https://github.com/mchinnappan100/pgdoc-cli#readme"
+}
